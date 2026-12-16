@@ -1,0 +1,8 @@
+# Downloaded / generated at run time
+shapefiles/
+sst/
+figures/
+outputs/
+precip_from_forecast_sst.nc
+__pycache__/
+*.log

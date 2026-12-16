@@ -1,0 +1,15 @@
+name: mca-forecast
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - numpy
+  - xarray
+  - netcdf4
+  - scipy
+  - pandas
+  - matplotlib
+  - cartopy
+  - geopandas
+  - shapely>=2.0
+  - requests
